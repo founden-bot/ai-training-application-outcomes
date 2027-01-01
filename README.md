@@ -1,0 +1,116 @@
+# AI Training Platform Application Outcomes (2027-01-01)
+
+What happened to people who applied to AI training platforms — how many were taken on, past screening, turned down, or heard nothing, how long an answer and the first payment took, and where people by kind of work and country actually found paid work.
+
+Compiled from the CVs and application reports of [AITraining.jobs](https://aitraining.jobs) members.
+
+- **Interactive explorer (filter by your kind of work & country):** https://aitraining.jobs/outcomes
+- **Live JSON dataset (updated daily, CC BY 4.0):** https://aitraining.jobs/outcomes.json
+- **Hugging Face mirror:** https://huggingface.co/datasets/aitrainingjobs/ai-training-application-outcomes
+- **Snapshot date:** `2027-01-01`
+
+## Application Outcomes by Platform
+
+Platforms where enough members reported how their application went (members' own answers only — never supplied by platforms):
+
+| Platform | Members reporting | Taken on | Past screening | Turned down | No answer yet | Half told of yes within | Half told of paid work within |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [AfterQuery](https://aitraining.jobs/platforms/afterquery/outcomes) | 100+ | 10% | 50% | 5% | 35% | 12 days | — |
+| [Braintrust](https://aitraining.jobs/platforms/braintrust/outcomes) | 25+ | 35% | 30% | — | 30% | 9 days | — |
+| [micro1](https://aitraining.jobs/platforms/micro1/outcomes) | 100+ | 25% | 40% | 10% | 25% | 8 days | 20 days |
+| [Turing](https://aitraining.jobs/platforms/turing/outcomes) | 50+ | — | 60% | — | 25% | — | — |
+| [Babel Audio](https://aitraining.jobs/platforms/babel-audio/outcomes) | 100+ | 20% | 55% | 10% | 20% | 8 days | 20 days |
+| [SuperAnnotate (SME)](https://aitraining.jobs/platforms/superannotate/outcomes) | 100+ | 50% | 35% | — | 10% | 13 days | 19 days |
+| [RemoExperts](https://aitraining.jobs/platforms/remoexperts/outcomes) | 100+ | 10% | 45% | 15% | 30% | 5 days | — |
+
+> **Caveat:** People who got in report back more often than people who did not, so these shares are not platform acceptance rates. The day a member reports is the latest the platform can have answered.
+
+## How Long Members Stay (CV Work History)
+
+Kaplan-Meier median duration (counting ongoing work) for platforms where at least 25 members list dated paid work on their CV:
+
+| Platform | Members with CV work | Half stayed at least | Top fields |
+| --- | --- | ---: | --- |
+| [Lifted (Upwork)](https://aitraining.jobs/platforms/lifted) | 25+ | 48 mo | Languages and translation (50%) |
+| [DataAnnotation](https://aitraining.jobs/platforms/dataannotation/outcomes) | 100+ | 30 mo | Languages and translation (30%), Software and IT (20%), Science, math and engineering (10%) |
+| [Snorkel AI Expert Community](https://aitraining.jobs/platforms/snorkel-ai) | 25+ | 25 mo | Software and IT (40%) |
+| [Invisible](https://aitraining.jobs/platforms/invisible-technologies/outcomes) | 100+ | 22 mo | Languages and translation (35%), Science, math and engineering (15%), Design, arts and audio (10%) |
+| [SuperAnnotate (SME)](https://aitraining.jobs/platforms/superannotate/outcomes) | 50+ | 22 mo | Languages and translation (40%), Health and medicine (15%) |
+| [Remotasks](https://aitraining.jobs/platforms/remotasks/outcomes) | 100+ | 21 mo | Languages and translation (20%), Software and IT (15%), Design, arts and audio (10%) |
+| [Sigma AI](https://aitraining.jobs/platforms/sigma-ai) | 25+ | 21 mo | Languages and translation (80%) |
+| [Outlier (Scale AI)](https://aitraining.jobs/platforms/outlier-scale-ai/outcomes) | 100+ | 19 mo | Languages and translation (35%), Software and IT (20%), Science, math and engineering (10%) |
+| [OneForma](https://aitraining.jobs/platforms/oneforma/outcomes) | 100+ | 18 mo | Languages and translation (55%), Software and IT (10%), Science, math and engineering (10%) |
+| [Welo Data](https://aitraining.jobs/platforms/welo-data/outcomes) | 100+ | 18 mo | Languages and translation (50%), Software and IT (10%), Business and management (5%) |
+| [Appen](https://aitraining.jobs/platforms/appen/outcomes) | 100+ | 17 mo | Languages and translation (45%), Design, arts and audio (10%), Software and IT (10%) |
+| [micro1](https://aitraining.jobs/platforms/micro1/outcomes) | 100+ | 17 mo | Languages and translation (25%), Design, arts and audio (15%), Business and management (10%) |
+| [Mindrift](https://aitraining.jobs/platforms/mindrift/outcomes) | 100+ | 16 mo | Languages and translation (30%), Software and IT (15%), Science, math and engineering (15%) |
+| [TELUS Digital AI](https://aitraining.jobs/platforms/telus-international-ai-community/outcomes) | 100+ | 16 mo | Languages and translation (40%), Software and IT (10%), Science, math and engineering (10%) |
+| [RWS TrainAI Community](https://aitraining.jobs/platforms/rws-trainai/outcomes) | 100+ | 15 mo | Languages and translation (50%), Software and IT (10%), Business and management (5%) |
+| [Handshake AI](https://aitraining.jobs/platforms/handshake-ai/outcomes) | 100+ | 14 mo | Software and IT (30%), Languages and translation (15%), Science, math and engineering (15%) |
+| [Uber AI Solutions](https://aitraining.jobs/platforms/uber-ai-solutions) | 50+ | 14 mo | Languages and translation (50%) |
+| [AfterQuery](https://aitraining.jobs/platforms/afterquery/outcomes) | 50+ | 13 mo | Software and IT (40%), Science, math and engineering (25%) |
+| [Alignerr](https://aitraining.jobs/platforms/alignerr/outcomes) | 100+ | 13 mo | Languages and translation (35%), Software and IT (15%), Science, math and engineering (15%) |
+| [Babel Audio](https://aitraining.jobs/platforms/babel-audio/outcomes) | 50+ | 13 mo | Languages and translation (55%), Design, arts and audio (25%) |
+| [Deccan AI (Soul AI)](https://aitraining.jobs/platforms/deccan-ai) | 25+ | 13 mo | Software and IT (30%), Science, math and engineering (30%) |
+| [iMerit](https://aitraining.jobs/platforms/imerit/outcomes) | 100+ | 13 mo | Languages and translation (45%), Design, arts and audio (10%), Software and IT (10%) |
+| [Mercor](https://aitraining.jobs/platforms/mercor/outcomes) | 100+ | 11 mo | Languages and translation (20%), Software and IT (15%), Science, math and engineering (15%) |
+| [xAI (SpaceXAI)](https://aitraining.jobs/platforms/xai) | 25+ | 10 mo | Languages and translation (50%), Design, arts and audio (20%) |
+| [Innodata](https://aitraining.jobs/platforms/innodata/outcomes) | 100+ | 9 mo | Languages and translation (20%), Software and IT (20%), Science, math and engineering (15%) |
+| [Turing](https://aitraining.jobs/platforms/turing/outcomes) | 100+ | 9 mo | Software and IT (40%), Science, math and engineering (20%), Languages and translation (15%) |
+| [TransPerfect DataForce](https://aitraining.jobs/platforms/transperfect-dataforce) | 50+ | 8 mo | Languages and translation (60%) |
+
+## Where Members Found Paid Work by Kind of Work
+
+| Kind of work | Members with CV work | Multi-platform | Most common platforms (recent 12 mo or all) |
+| --- | --- | ---: | --- |
+| [Languages and translation](https://aitraining.jobs/outcomes/languages-and-translation) | 100+ | 35% | Outlier (Scale AI) (20%), micro1 (15%), Appen (10%) |
+| [Science, math and engineering](https://aitraining.jobs/outcomes/science-math-and-engineering) | 100+ | 35% | Innodata (20%), Mercor (20%), micro1 (15%) |
+| [Teaching](https://aitraining.jobs/outcomes/teaching) | 100+ | 25% | Mercor (20%), Outlier (Scale AI) (20%) |
+| [Software and IT](https://aitraining.jobs/outcomes/software-and-it) | 100+ | 25% | Innodata (20%), Handshake AI (15%), Mercor (15%) |
+| [Business and management](https://aitraining.jobs/outcomes/business-and-management) | 100+ | 25% | Mercor (20%), Outlier (Scale AI) (20%), Innodata (15%) |
+| [Writing and media](https://aitraining.jobs/outcomes/writing-and-media) | 100+ | 30% | Outlier (Scale AI) (20%), Innodata (15%), Mercor (15%) |
+| [Design, arts and audio](https://aitraining.jobs/outcomes/design-arts-and-audio) | 100+ | 35% | micro1 (30%), Mercor (15%), Outlier (Scale AI) (15%) |
+| [Health and medicine](https://aitraining.jobs/outcomes/health-and-medicine) | 100+ | 25% | Mercor (25%), Outlier (Scale AI) (20%), micro1 (15%) |
+| [Admin, support and service](https://aitraining.jobs/outcomes/admin-support-and-service) | 100+ | 15% | Innodata (30%), Outlier (Scale AI) (20%), micro1 (15%) |
+| [Data and AI work](https://aitraining.jobs/outcomes?work=data-ai) | 100+ | 35% | Innodata (45%) |
+| [Finance and accounting](https://aitraining.jobs/outcomes/finance-and-accounting) | 100+ | 30% | Mercor (25%), Outlier (Scale AI) (15%), Innodata (10%) |
+| [Trades and operations](https://aitraining.jobs/outcomes?work=trades) | 25+ | 30% | Outlier (Scale AI) (30%) |
+| [Law](https://aitraining.jobs/outcomes/law) | 50+ | 30% | Mercor (40%), micro1 (25%) |
+
+## Where Members Found Paid Work by Country (Selected)
+
+| Country | Members with CV work | Taken on (of reporting) | Most common platforms (recent 12 mo or all) |
+| --- | --- | ---: | --- |
+| [United Kingdom](https://aitraining.jobs/outcomes/united-kingdom) | 100+ | — | Mercor (40%), micro1 (20%), Outlier (Scale AI) (20%) |
+| [Brazil](https://aitraining.jobs/outcomes/brazil) | 100+ | 20% | micro1 (25%), Outlier (Scale AI) (25%), RWS TrainAI Community (10%) |
+| [India](https://aitraining.jobs/outcomes/india) | 100+ | 30% | Innodata (40%), Outlier (Scale AI) (15%), Handshake AI (10%) |
+| [France](https://aitraining.jobs/outcomes?country=FR) | 50+ | — | Outlier (Scale AI) (35%) |
+| [Philippines](https://aitraining.jobs/outcomes/philippines) | 100+ | — | Innodata (40%), Outlier (Scale AI) (15%), RWS TrainAI Community (15%) |
+| [Canada](https://aitraining.jobs/outcomes/canada) | 100+ | — | Mercor (35%), micro1 (20%), Outlier (Scale AI) (20%) |
+| [Nigeria](https://aitraining.jobs/outcomes/nigeria) | 100+ | — | micro1 (20%), Outlier (Scale AI) (20%), Mercor (15%) |
+| [United States](https://aitraining.jobs/outcomes/united-states) | 100+ | 35% | Handshake AI (30%), Mercor (25%), micro1 (20%) |
+| [Kenya](https://aitraining.jobs/outcomes/kenya) | 100+ | — | iMerit (20%), Turing (20%) |
+| [Spain](https://aitraining.jobs/outcomes/spain) | 100+ | — | Mercor (25%) |
+| [Australia](https://aitraining.jobs/outcomes?country=AU) | 25+ | — | Mercor (30%), Outlier (Scale AI) (30%) |
+| [Germany](https://aitraining.jobs/outcomes?country=DE) | 25+ | — | — |
+| [Indonesia](https://aitraining.jobs/outcomes/indonesia) | 100+ | 30% | Outlier (Scale AI) (25%), RWS TrainAI Community (20%), Mercor (15%) |
+
+## Platforms Where We Know Too Little Yet
+
+Too few members have listed paid work or reported application outcomes yet for 46 platforms: Surge AI, Prime Intellect, Pila8, Anyone AI, Claru, Begun, IXO, Applied Work, CleverX, User Interviews, Respondent, dscout, Sapien, Wirestock, PublicAI, Sahara AI, DiagnosUs, RealTrainAI, Aligned Labs, rustLabs, Pasiflora AI, Twine AI, Hive Micro, Shaip (Collaborate by Shaip), Hashlist, Vetto, Weekday, Rise Data Labs, Scale AI Human Frontier Collective, Anthropic, Elsevier Health, Headway, PointClickCare, AITraining.jobs projects, Vals AI, Edison Scientific, Inworld AI, EvolutionIQ, JazzX AI, Trellis, Kastle, Limbic, Mistral AI, Cohere, Hub.xyz, YPAI.
+
+If you applied to one of these platforms, you can contribute your result anonymously (published only in groups of 10+ members) at https://aitraining.jobs/outcomes/tell.
+
+## Files in This Repository
+
+- `data/outcomes.json` — Full structured JSON snapshot matching `https://aitraining.jobs/outcomes.json`
+- `data/platforms.csv` — Platform-level application outcomes and CV stay durations (43 platforms)
+- `data/by-work.csv` — Outcomes and top platforms by kind of work (13 groups)
+- `data/by-country.csv` — Outcomes and top platforms by country (34 countries)
+
+## Methodology & Privacy
+
+- **Source:** AITraining.jobs members' own CVs and self-reported application answers only. No figure comes from any platform or private partner report.
+- **Minimum group sizes:** At least 10 distinct people behind any figure, and at least 25 behind any list of shares or median stay.
+- **Rounding & bands:** Shares are rounded to the nearest 5% (never 0% or 100%). Group sizes are reported only as bands (`10+`, `25+`, `50+`, `100+`). No member can be identified.
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0). Please cite [AITraining.jobs/outcomes](https://aitraining.jobs/outcomes).
