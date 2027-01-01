@@ -1,0 +1,6529 @@
+{
+  "name": "What happened to people who applied to AI training platforms",
+  "description": "How applications to AI training platforms went, by platform, kind of work and country: where members stood, how long an answer and the first payment took, and where their paid AI training work was. From the CVs and answers of AITraining.jobs members.",
+  "source": "https://aitraining.jobs/outcomes",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measurement_technique": "Members' own CVs and answers. A figure stands on at least 10 people and a list of shares on at least 25; shares are rounded to the nearest 5% and a value too few people stand behind is null. Nothing in it comes from a platform. People who got in tell us more often than people who did not, so this is not an acceptance rate.",
+  "updated": "2027-01-01",
+  "temporal_coverage": "2027-01-01",
+  "all_members": {
+    "members_with_paid_work_on_their_cv": "100+",
+    "worked_at": [
+      {
+        "name": "Outlier (Scale AI)",
+        "pct": 25
+      },
+      {
+        "name": "Appen",
+        "pct": 10
+      },
+      {
+        "name": "Innodata",
+        "pct": 10
+      },
+      {
+        "name": "Mercor",
+        "pct": 10
+      },
+      {
+        "name": "micro1",
+        "pct": 10
+      },
+      {
+        "name": "RWS TrainAI Community",
+        "pct": 10
+      },
+      {
+        "name": "TELUS Digital AI",
+        "pct": 10
+      },
+      {
+        "name": "Alignerr",
+        "pct": 5
+      },
+      {
+        "name": "DataAnnotation",
+        "pct": 5
+      },
+      {
+        "name": "Handshake AI",
+        "pct": 5
+      },
+      {
+        "name": "iMerit",
+        "pct": 5
+      },
+      {
+        "name": "Invisible",
+        "pct": 5
+      },
+      {
+        "name": "Mindrift",
+        "pct": 5
+      },
+      {
+        "name": "OneForma",
+        "pct": 5
+      },
+      {
+        "name": "Remotasks",
+        "pct": 5
+      },
+      {
+        "name": "Turing",
+        "pct": 5
+      },
+      {
+        "name": "Welo Data",
+        "pct": 5
+      }
+    ],
+    "began_in_the_last_12_months_at": [
+      {
+        "name": "Innodata",
+        "pct": 15
+      },
+      {
+        "name": "Mercor",
+        "pct": 15
+      },
+      {
+        "name": "micro1",
+        "pct": 15
+      },
+      {
+        "name": "Outlier (Scale AI)",
+        "pct": 15
+      },
+      {
+        "name": "Handshake AI",
+        "pct": 10
+      },
+      {
+        "name": "Alignerr",
+        "pct": 5
+      },
+      {
+        "name": "Appen",
+        "pct": 5
+      },
+      {
+        "name": "DataAnnotation",
+        "pct": 5
+      },
+      {
+        "name": "iMerit",
+        "pct": 5
+      },
+      {
+        "name": "OneForma",
+        "pct": 5
+      },
+      {
+        "name": "RWS TrainAI Community",
+        "pct": 5
+      },
+      {
+        "name": "TELUS Digital AI",
+        "pct": 5
+      },
+      {
+        "name": "Turing",
+        "pct": 5
+      },
+      {
+        "name": "Welo Data",
+        "pct": 5
+      }
+    ],
+    "worked_at_more_than_one_platform_pct": 30,
+    "applications": {
+      "members": "100+",
+      "taken_on_pct": 30,
+      "past_first_screening_pct": 40,
+      "turned_down_pct": 10,
+      "no_answer_yet_pct": 25,
+      "half_told_us_of_a_yes_within_days": 11,
+      "half_told_us_of_a_no_within_days": 9,
+      "half_told_us_of_paid_work_within_days": 13
+    },
+    "wait_for_an_answer": null,
+    "wait_for_the_first_payment": null
+  },
+  "platforms": [
+    {
+      "slug": "alignerr",
+      "name": "Alignerr",
+      "url": "https://aitraining.jobs/platforms/alignerr/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 13,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 35
+        },
+        {
+          "name": "Software and IT",
+          "pct": 15
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 15
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 10
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 25
+        },
+        {
+          "name": "Brazil",
+          "pct": 15
+        },
+        {
+          "name": "United States",
+          "pct": 10
+        },
+        {
+          "name": "Philippines",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Alignerr on their CV. Half of them stayed at least 13 months, counting work that still runs."
+    },
+    {
+      "slug": "invisible-technologies",
+      "name": "Invisible",
+      "url": "https://aitraining.jobs/platforms/invisible-technologies/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 22,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 35
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 15
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 25
+        },
+        {
+          "name": "United States",
+          "pct": 10
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Indonesia",
+          "pct": 5
+        },
+        {
+          "name": "South Africa",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "Welo Data",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Invisible on their CV. Half of them stayed at least 22 months, counting work that still runs."
+    },
+    {
+      "slug": "prolific",
+      "name": "Prolific",
+      "url": "https://aitraining.jobs/platforms/prolific",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Prolific on their CV."
+    },
+    {
+      "slug": "handshake-ai",
+      "name": "Handshake AI",
+      "url": "https://aitraining.jobs/platforms/handshake-ai/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 14,
+      "kinds_of_work": [
+        {
+          "name": "Software and IT",
+          "pct": 30
+        },
+        {
+          "name": "Languages and translation",
+          "pct": 15
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 15
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 35
+        },
+        {
+          "name": "United States",
+          "pct": 35
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Mercor",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "AfterQuery",
+          "pct": 5
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Deccan AI (Soul AI)",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Snorkel AI Expert Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Handshake AI on their CV. Half of them stayed at least 14 months, counting work that still runs."
+    },
+    {
+      "slug": "mindrift",
+      "name": "Mindrift",
+      "url": "https://aitraining.jobs/platforms/mindrift/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 16,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 30
+        },
+        {
+          "name": "Software and IT",
+          "pct": 15
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 15
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nigeria",
+          "pct": 20
+        },
+        {
+          "name": "Kenya",
+          "pct": 15
+        },
+        {
+          "name": "India",
+          "pct": 10
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Invisible",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Mindrift on their CV. Half of them stayed at least 16 months, counting work that still runs."
+    },
+    {
+      "slug": "opentrain-ai",
+      "name": "OpenTrain AI",
+      "url": "https://aitraining.jobs/platforms/opentrain-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at OpenTrain AI on their CV."
+    },
+    {
+      "slug": "dataannotation",
+      "name": "DataAnnotation",
+      "url": "https://aitraining.jobs/platforms/dataannotation/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 30,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 30
+        },
+        {
+          "name": "Software and IT",
+          "pct": 20
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Law",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "United States",
+          "pct": 20
+        },
+        {
+          "name": "India",
+          "pct": 15
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Canada",
+          "pct": 5
+        },
+        {
+          "name": "Egypt",
+          "pct": 5
+        },
+        {
+          "name": "United Kingdom",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at DataAnnotation on their CV. Half of them stayed at least 30 months, counting work that still runs."
+    },
+    {
+      "slug": "mercor",
+      "name": "Mercor",
+      "url": "https://aitraining.jobs/platforms/mercor/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 11,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 20
+        },
+        {
+          "name": "Software and IT",
+          "pct": 15
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 15
+        },
+        {
+          "name": "Business and management",
+          "pct": 10
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 10
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 10
+        },
+        {
+          "name": "Teaching",
+          "pct": 5
+        },
+        {
+          "name": "Law",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        },
+        {
+          "name": "United States",
+          "pct": 20
+        },
+        {
+          "name": "United Kingdom",
+          "pct": 10
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Canada",
+          "pct": 5
+        },
+        {
+          "name": "Indonesia",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Mercor on their CV. Half of them stayed at least 11 months, counting work that still runs."
+    },
+    {
+      "slug": "outlier-scale-ai",
+      "name": "Outlier (Scale AI)",
+      "url": "https://aitraining.jobs/platforms/outlier-scale-ai/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 19,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 35
+        },
+        {
+          "name": "Software and IT",
+          "pct": 20
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        },
+        {
+          "name": "Teaching",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        },
+        {
+          "name": "United States",
+          "pct": 10
+        },
+        {
+          "name": "Bangladesh",
+          "pct": 5
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Canada",
+          "pct": 5
+        },
+        {
+          "name": "Egypt",
+          "pct": 5
+        },
+        {
+          "name": "United Kingdom",
+          "pct": 5
+        },
+        {
+          "name": "Indonesia",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        },
+        {
+          "name": "Philippines",
+          "pct": 5
+        },
+        {
+          "name": "Türkiye",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Remotasks",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Outlier (Scale AI) on their CV. Half of them stayed at least 19 months, counting work that still runs."
+    },
+    {
+      "slug": "xai",
+      "name": "xAI (SpaceXAI)",
+      "url": "https://aitraining.jobs/platforms/xai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": 10,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 50
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 20
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "in_words": "At least 25 AITraining.jobs members list paid work at xAI (SpaceXAI) on their CV. Half of them stayed at least 10 months, counting work that still runs."
+    },
+    {
+      "slug": "afterquery",
+      "name": "AfterQuery",
+      "url": "https://aitraining.jobs/platforms/afterquery/outcomes",
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 10,
+        "past_first_screening_pct": 50,
+        "turned_down_pct": 5,
+        "no_answer_yet_pct": 35,
+        "half_told_us_of_a_yes_within_days": 12,
+        "half_told_us_of_a_no_within_days": 18,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "applications_by_kind_of_work": [
+        {
+          "kind_of_work": "Health and medicine",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 60,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "kind_of_work": "Languages and translation",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 45,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": 40,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "kind_of_work": "Software and IT",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 50,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": 45,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "applications_by_country": [
+        {
+          "country": "India",
+          "country_code": "IN",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 55,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": 30,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "country": "United States",
+          "country_code": "US",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 40,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": 40,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "50+",
+      "half_stayed_at_least_months": 13,
+      "kinds_of_work": [
+        {
+          "name": "Software and IT",
+          "pct": 40
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 25
+        }
+      ],
+      "countries": [
+        {
+          "name": "Ethiopia",
+          "pct": 25
+        },
+        {
+          "name": "India",
+          "pct": 15
+        },
+        {
+          "name": "United States",
+          "pct": 15
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Handshake AI",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        }
+      ],
+      "in_words": "Of more than 100 AITraining.jobs members who told us how their AfterQuery application went, about 10% had been taken on, 50% were past a first screening, 5% had been turned down and 35% had no answer yet (their own answers, to 1 Jan 2027). At least 50 AITraining.jobs members list paid work at AfterQuery on their CV. Half of them stayed at least 13 months, counting work that still runs."
+    },
+    {
+      "slug": "datacurve",
+      "name": "Datacurve (Shipd)",
+      "url": "https://aitraining.jobs/platforms/datacurve",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Datacurve (Shipd) on their CV."
+    },
+    {
+      "slug": "braintrust",
+      "name": "Braintrust",
+      "url": "https://aitraining.jobs/platforms/braintrust/outcomes",
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 35,
+        "past_first_screening_pct": 30,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 30,
+        "half_told_us_of_a_yes_within_days": 9,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": null,
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "Of at least 25 AITraining.jobs members who told us how their Braintrust application went, about 35% had been taken on, 30% were past a first screening and 30% had no answer yet (their own answers, to 1 Jan 2027)."
+    },
+    {
+      "slug": "micro1",
+      "name": "micro1",
+      "url": "https://aitraining.jobs/platforms/micro1/outcomes",
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 25,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": 10,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": 8,
+        "half_told_us_of_a_no_within_days": 8,
+        "half_told_us_of_paid_work_within_days": 20
+      },
+      "applications_by_kind_of_work": [
+        {
+          "kind_of_work": "Health and medicine",
+          "members": "25+",
+          "taken_on_pct": 30,
+          "past_first_screening_pct": 45,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "kind_of_work": "Languages and translation",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 45,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "kind_of_work": "Software and IT",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 40,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "applications_by_country": [
+        {
+          "country": "India",
+          "country_code": "IN",
+          "members": "25+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 40,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "country": "United States",
+          "country_code": "US",
+          "members": "25+",
+          "taken_on_pct": 45,
+          "past_first_screening_pct": null,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": 6,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 17,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 25
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 15
+        },
+        {
+          "name": "Business and management",
+          "pct": 10
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 10
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Law",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 15
+        },
+        {
+          "name": "United States",
+          "pct": 15
+        },
+        {
+          "name": "Brazil",
+          "pct": 10
+        },
+        {
+          "name": "Canada",
+          "pct": 5
+        },
+        {
+          "name": "Spain",
+          "pct": 5
+        },
+        {
+          "name": "United Kingdom",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        },
+        {
+          "name": "Philippines",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "in_words": "Of more than 100 AITraining.jobs members who told us how their micro1 application went, about 25% had been taken on, 40% were past a first screening, 10% had been turned down and 25% had no answer yet (their own answers, to 1 Jan 2027). More than 100 AITraining.jobs members list paid work at micro1 on their CV. Half of them stayed at least 17 months, counting work that still runs."
+    },
+    {
+      "slug": "turing",
+      "name": "Turing",
+      "url": "https://aitraining.jobs/platforms/turing/outcomes",
+      "applications": {
+        "members": "50+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 60,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 9,
+      "kinds_of_work": [
+        {
+          "name": "Software and IT",
+          "pct": 40
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 20
+        },
+        {
+          "name": "Languages and translation",
+          "pct": 15
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Teaching",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 40
+        },
+        {
+          "name": "Nigeria",
+          "pct": 10
+        },
+        {
+          "name": "Pakistan",
+          "pct": 10
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "United States",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        }
+      ],
+      "in_words": "Of at least 50 AITraining.jobs members who told us how their Turing application went, about 60% were past a first screening and 25% had no answer yet (their own answers, to 1 Jan 2027). More than 100 AITraining.jobs members list paid work at Turing on their CV. Half of them stayed at least 9 months, counting work that still runs."
+    },
+    {
+      "slug": "babel-audio",
+      "name": "Babel Audio",
+      "url": "https://aitraining.jobs/platforms/babel-audio/outcomes",
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 20,
+        "past_first_screening_pct": 55,
+        "turned_down_pct": 10,
+        "no_answer_yet_pct": 20,
+        "half_told_us_of_a_yes_within_days": 8,
+        "half_told_us_of_a_no_within_days": 12,
+        "half_told_us_of_paid_work_within_days": 20
+      },
+      "applications_by_kind_of_work": [
+        {
+          "kind_of_work": "Languages and translation",
+          "members": "50+",
+          "taken_on_pct": null,
+          "past_first_screening_pct": 70,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": null,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "50+",
+      "half_stayed_at_least_months": 13,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 55
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 25
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        },
+        {
+          "name": "United States",
+          "pct": 20
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        }
+      ],
+      "in_words": "Of more than 100 AITraining.jobs members who told us how their Babel Audio application went, about 20% had been taken on, 55% were past a first screening, 10% had been turned down and 20% had no answer yet (their own answers, to 1 Jan 2027). At least 50 AITraining.jobs members list paid work at Babel Audio on their CV. Half of them stayed at least 13 months, counting work that still runs."
+    },
+    {
+      "slug": "sovrano-ai",
+      "name": "Sovrano AI",
+      "url": "https://aitraining.jobs/platforms/sovrano-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Sovrano AI on their CV."
+    },
+    {
+      "slug": "toloka",
+      "name": "Toloka",
+      "url": "https://aitraining.jobs/platforms/toloka",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "50+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 40
+        }
+      ],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 50 AITraining.jobs members list paid work at Toloka on their CV."
+    },
+    {
+      "slug": "appen",
+      "name": "Appen",
+      "url": "https://aitraining.jobs/platforms/appen/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 17,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 45
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Data and AI work",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 15
+        },
+        {
+          "name": "Philippines",
+          "pct": 10
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Egypt",
+          "pct": 5
+        },
+        {
+          "name": "Indonesia",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        },
+        {
+          "name": "Türkiye",
+          "pct": 5
+        },
+        {
+          "name": "United States",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "Remotasks",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Appen on their CV. Half of them stayed at least 17 months, counting work that still runs."
+    },
+    {
+      "slug": "sigma-ai",
+      "name": "Sigma AI",
+      "url": "https://aitraining.jobs/platforms/sigma-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": 21,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 80
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 25
+        }
+      ],
+      "also_worked_at": [],
+      "in_words": "At least 25 AITraining.jobs members list paid work at Sigma AI on their CV. Half of them stayed at least 21 months, counting work that still runs."
+    },
+    {
+      "slug": "remotasks",
+      "name": "Remotasks",
+      "url": "https://aitraining.jobs/platforms/remotasks/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 21,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 20
+        },
+        {
+          "name": "Software and IT",
+          "pct": 15
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Data and AI work",
+          "pct": 10
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 10
+        },
+        {
+          "name": "Writing and media",
+          "pct": 10
+        }
+      ],
+      "countries": [
+        {
+          "name": "Kenya",
+          "pct": 30
+        },
+        {
+          "name": "Philippines",
+          "pct": 30
+        },
+        {
+          "name": "India",
+          "pct": 10
+        },
+        {
+          "name": "United States",
+          "pct": 10
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Remotasks on their CV. Half of them stayed at least 21 months, counting work that still runs."
+    },
+    {
+      "slug": "telus-international-ai-community",
+      "name": "TELUS Digital AI",
+      "url": "https://aitraining.jobs/platforms/telus-international-ai-community/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 16,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 40
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        },
+        {
+          "name": "Data and AI work",
+          "pct": 5
+        },
+        {
+          "name": "Teaching",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 15
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Spain",
+          "pct": 5
+        },
+        {
+          "name": "Indonesia",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        },
+        {
+          "name": "Philippines",
+          "pct": 5
+        },
+        {
+          "name": "Poland",
+          "pct": 5
+        },
+        {
+          "name": "Romania",
+          "pct": 5
+        },
+        {
+          "name": "United States",
+          "pct": 5
+        },
+        {
+          "name": "South Africa",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at TELUS Digital AI on their CV. Half of them stayed at least 16 months, counting work that still runs."
+    },
+    {
+      "slug": "superannotate",
+      "name": "SuperAnnotate (SME)",
+      "url": "https://aitraining.jobs/platforms/superannotate/outcomes",
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 50,
+        "past_first_screening_pct": 35,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 10,
+        "half_told_us_of_a_yes_within_days": 13,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": 19
+      },
+      "applications_by_kind_of_work": [
+        {
+          "kind_of_work": "Health and medicine",
+          "members": "25+",
+          "taken_on_pct": 70,
+          "past_first_screening_pct": null,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": 18,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        },
+        {
+          "kind_of_work": "Languages and translation",
+          "members": "50+",
+          "taken_on_pct": 35,
+          "past_first_screening_pct": 50,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": 13,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "applications_by_country": [
+        {
+          "country": "India",
+          "country_code": "IN",
+          "members": "50+",
+          "taken_on_pct": 55,
+          "past_first_screening_pct": 30,
+          "turned_down_pct": null,
+          "no_answer_yet_pct": null,
+          "half_told_us_of_a_yes_within_days": 11,
+          "half_told_us_of_a_no_within_days": null,
+          "half_told_us_of_paid_work_within_days": null
+        }
+      ],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "50+",
+      "half_stayed_at_least_months": 22,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 40
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 15
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        },
+        {
+          "name": "Bangladesh",
+          "pct": 15
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        }
+      ],
+      "in_words": "Of more than 100 AITraining.jobs members who told us how their SuperAnnotate (SME) application went, about 50% had been taken on, 35% were past a first screening and 10% had no answer yet (their own answers, to 1 Jan 2027). At least 50 AITraining.jobs members list paid work at SuperAnnotate (SME) on their CV. Half of them stayed at least 22 months, counting work that still runs."
+    },
+    {
+      "slug": "pareto-ai",
+      "name": "Pareto AI",
+      "url": "https://aitraining.jobs/platforms/pareto-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Pareto AI on their CV."
+    },
+    {
+      "slug": "deccan-ai",
+      "name": "Deccan AI (Soul AI)",
+      "url": "https://aitraining.jobs/platforms/deccan-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": 13,
+      "kinds_of_work": [
+        {
+          "name": "Software and IT",
+          "pct": 30
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 30
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 90
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 25
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 20
+        }
+      ],
+      "in_words": "At least 25 AITraining.jobs members list paid work at Deccan AI (Soul AI) on their CV. Half of them stayed at least 13 months, counting work that still runs."
+    },
+    {
+      "slug": "remoexperts",
+      "name": "RemoExperts",
+      "url": "https://aitraining.jobs/platforms/remoexperts/outcomes",
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 10,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": 15,
+        "no_answer_yet_pct": 30,
+        "half_told_us_of_a_yes_within_days": 5,
+        "half_told_us_of_a_no_within_days": 4,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": null,
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "Of more than 100 AITraining.jobs members who told us how their RemoExperts application went, about 10% had been taken on, 45% were past a first screening, 15% had been turned down and 30% had no answer yet (their own answers, to 1 Jan 2027)."
+    },
+    {
+      "slug": "imerit",
+      "name": "iMerit",
+      "url": "https://aitraining.jobs/platforms/imerit/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 13,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 45
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 10
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Data and AI work",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 30
+        },
+        {
+          "name": "Kenya",
+          "pct": 10
+        },
+        {
+          "name": "Indonesia",
+          "pct": 5
+        },
+        {
+          "name": "Philippines",
+          "pct": 5
+        },
+        {
+          "name": "Türkiye",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Innodata",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at iMerit on their CV. Half of them stayed at least 13 months, counting work that still runs."
+    },
+    {
+      "slug": "sama",
+      "name": "Sama",
+      "url": "https://aitraining.jobs/platforms/sama",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Sama on their CV."
+    },
+    {
+      "slug": "terac",
+      "name": "Terac",
+      "url": "https://aitraining.jobs/platforms/terac",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Terac on their CV."
+    },
+    {
+      "slug": "clickworker",
+      "name": "Clickworker",
+      "url": "https://aitraining.jobs/platforms/clickworker",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 35
+        }
+      ],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 25 AITraining.jobs members list paid work at Clickworker on their CV."
+    },
+    {
+      "slug": "transperfect-dataforce",
+      "name": "TransPerfect DataForce",
+      "url": "https://aitraining.jobs/platforms/transperfect-dataforce",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "50+",
+      "half_stayed_at_least_months": 8,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 60
+        }
+      ],
+      "countries": [
+        {
+          "name": "Spain",
+          "pct": 25
+        }
+      ],
+      "also_worked_at": [],
+      "in_words": "At least 50 AITraining.jobs members list paid work at TransPerfect DataForce on their CV. Half of them stayed at least 8 months, counting work that still runs."
+    },
+    {
+      "slug": "uber-ai-solutions",
+      "name": "Uber AI Solutions",
+      "url": "https://aitraining.jobs/platforms/uber-ai-solutions",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "50+",
+      "half_stayed_at_least_months": 14,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 50
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 60
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "in_words": "At least 50 AITraining.jobs members list paid work at Uber AI Solutions on their CV. Half of them stayed at least 14 months, counting work that still runs."
+    },
+    {
+      "slug": "oneforma",
+      "name": "OneForma",
+      "url": "https://aitraining.jobs/platforms/oneforma/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 18,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 55
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 10
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        },
+        {
+          "name": "Nigeria",
+          "pct": 10
+        },
+        {
+          "name": "Türkiye",
+          "pct": 10
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Egypt",
+          "pct": 5
+        },
+        {
+          "name": "Spain",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "Welo Data",
+          "pct": 10
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at OneForma on their CV. Half of them stayed at least 18 months, counting work that still runs."
+    },
+    {
+      "slug": "perle",
+      "name": "Perle Labs",
+      "url": "https://aitraining.jobs/platforms/perle",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Perle Labs on their CV."
+    },
+    {
+      "slug": "fleet-ai",
+      "name": "Fleet AI",
+      "url": "https://aitraining.jobs/platforms/fleet-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Fleet AI on their CV."
+    },
+    {
+      "slug": "snorkel-ai",
+      "name": "Snorkel AI Expert Community",
+      "url": "https://aitraining.jobs/platforms/snorkel-ai",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": 25,
+      "kinds_of_work": [
+        {
+          "name": "Software and IT",
+          "pct": 40
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 45
+        },
+        {
+          "name": "United States",
+          "pct": 40
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Handshake AI",
+          "pct": 30
+        }
+      ],
+      "in_words": "At least 25 AITraining.jobs members list paid work at Snorkel AI Expert Community on their CV. Half of them stayed at least 25 months, counting work that still runs."
+    },
+    {
+      "slug": "welo-data",
+      "name": "Welo Data",
+      "url": "https://aitraining.jobs/platforms/welo-data/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 18,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 50
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 25
+        },
+        {
+          "name": "Indonesia",
+          "pct": 10
+        },
+        {
+          "name": "United States",
+          "pct": 10
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Spain",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "Invisible",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Welo Data on their CV. Half of them stayed at least 18 months, counting work that still runs."
+    },
+    {
+      "slug": "rws-trainai",
+      "name": "RWS TrainAI Community",
+      "url": "https://aitraining.jobs/platforms/rws-trainai/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 15,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 50
+        },
+        {
+          "name": "Software and IT",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 5
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 20
+        },
+        {
+          "name": "Indonesia",
+          "pct": 10
+        },
+        {
+          "name": "Philippines",
+          "pct": 10
+        },
+        {
+          "name": "Bangladesh",
+          "pct": 5
+        },
+        {
+          "name": "Brazil",
+          "pct": 5
+        },
+        {
+          "name": "Egypt",
+          "pct": 5
+        },
+        {
+          "name": "Kenya",
+          "pct": 5
+        },
+        {
+          "name": "Nigeria",
+          "pct": 5
+        },
+        {
+          "name": "Thailand",
+          "pct": 5
+        },
+        {
+          "name": "Türkiye",
+          "pct": 5
+        },
+        {
+          "name": "United States",
+          "pct": 5
+        },
+        {
+          "name": "South Africa",
+          "pct": 5
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at RWS TrainAI Community on their CV. Half of them stayed at least 15 months, counting work that still runs."
+    },
+    {
+      "slug": "datamundi",
+      "name": "DATAmundi",
+      "url": "https://aitraining.jobs/platforms/datamundi",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at DATAmundi on their CV."
+    },
+    {
+      "slug": "neevo",
+      "name": "Neevo",
+      "url": "https://aitraining.jobs/platforms/neevo",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "10+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 10 AITraining.jobs members list paid work at Neevo on their CV."
+    },
+    {
+      "slug": "innodata",
+      "name": "Innodata",
+      "url": "https://aitraining.jobs/platforms/innodata/outcomes",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "100+",
+      "half_stayed_at_least_months": 9,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 20
+        },
+        {
+          "name": "Software and IT",
+          "pct": 20
+        },
+        {
+          "name": "Science, math and engineering",
+          "pct": 15
+        },
+        {
+          "name": "Admin, support and service",
+          "pct": 10
+        },
+        {
+          "name": "Business and management",
+          "pct": 5
+        },
+        {
+          "name": "Design, arts and audio",
+          "pct": 5
+        },
+        {
+          "name": "Data and AI work",
+          "pct": 5
+        },
+        {
+          "name": "Finance and accounting",
+          "pct": 5
+        },
+        {
+          "name": "Health and medicine",
+          "pct": 5
+        },
+        {
+          "name": "Writing and media",
+          "pct": 5
+        }
+      ],
+      "countries": [
+        {
+          "name": "India",
+          "pct": 75
+        },
+        {
+          "name": "Philippines",
+          "pct": 15
+        }
+      ],
+      "also_worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 10
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "in_words": "More than 100 AITraining.jobs members list paid work at Innodata on their CV. Half of them stayed at least 9 months, counting work that still runs."
+    },
+    {
+      "slug": "volga-partners",
+      "name": "Volga Partners",
+      "url": "https://aitraining.jobs/platforms/volga-partners",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": null,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 55
+        }
+      ],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 25 AITraining.jobs members list paid work at Volga Partners on their CV."
+    },
+    {
+      "slug": "lifted",
+      "name": "Lifted (Upwork)",
+      "url": "https://aitraining.jobs/platforms/lifted",
+      "applications": null,
+      "applications_by_kind_of_work": [],
+      "applications_by_country": [],
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null,
+      "members_with_paid_work_on_their_cv": "25+",
+      "half_stayed_at_least_months": 48,
+      "kinds_of_work": [
+        {
+          "name": "Languages and translation",
+          "pct": 50
+        }
+      ],
+      "countries": [],
+      "also_worked_at": [],
+      "in_words": "At least 25 AITraining.jobs members list paid work at Lifted (Upwork) on their CV. Half of them stayed at least 48 months, counting work that still runs."
+    }
+  ],
+  "too_little_known": [
+    "Surge AI",
+    "Prime Intellect",
+    "Pila8",
+    "Anyone AI",
+    "Claru",
+    "Begun",
+    "IXO",
+    "Applied Work",
+    "CleverX",
+    "User Interviews",
+    "Respondent",
+    "dscout",
+    "Sapien",
+    "Wirestock",
+    "PublicAI",
+    "Sahara AI",
+    "DiagnosUs",
+    "RealTrainAI",
+    "Aligned Labs",
+    "rustLabs",
+    "Pasiflora AI",
+    "Twine AI",
+    "Hive Micro",
+    "Shaip (Collaborate by Shaip)",
+    "Hashlist",
+    "Vetto",
+    "Weekday",
+    "Rise Data Labs",
+    "Scale AI Human Frontier Collective",
+    "Anthropic",
+    "Elsevier Health",
+    "Headway",
+    "PointClickCare",
+    "AITraining.jobs projects",
+    "Vals AI",
+    "Edison Scientific",
+    "Inworld AI",
+    "EvolutionIQ",
+    "JazzX AI",
+    "Trellis",
+    "Kastle",
+    "Limbic",
+    "Mistral AI",
+    "Cohere",
+    "Hub.xyz",
+    "YPAI"
+  ],
+  "by_kind_of_work": [
+    {
+      "kind_of_work": "Languages and translation",
+      "url": "https://aitraining.jobs/outcomes/languages-and-translation",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Babel Audio",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "TransPerfect DataForce",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Babel Audio",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "SuperAnnotate (SME)",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        },
+        {
+          "name": "xAI (SpaceXAI)",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 20,
+        "past_first_screening_pct": 50,
+        "turned_down_pct": 5,
+        "no_answer_yet_pct": 20,
+        "half_told_us_of_a_yes_within_days": 13,
+        "half_told_us_of_a_no_within_days": 7,
+        "half_told_us_of_paid_work_within_days": 21
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Science, math and engineering",
+      "url": "https://aitraining.jobs/outcomes/science-math-and-engineering",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "Innodata",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "AfterQuery",
+          "pct": 5
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Deccan AI (Soul AI)",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Remotasks",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "50+",
+        "taken_on_pct": 30,
+        "past_first_screening_pct": 35,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 30,
+        "half_told_us_of_a_yes_within_days": 8,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Teaching",
+      "url": "https://aitraining.jobs/outcomes/teaching",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 30,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": 14,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "url": "https://aitraining.jobs/outcomes/software-and-it",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "Innodata",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "AfterQuery",
+          "pct": 5
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Remotasks",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 20
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "AfterQuery",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 25,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": 10,
+        "no_answer_yet_pct": 30,
+        "half_told_us_of_a_yes_within_days": 11,
+        "half_told_us_of_a_no_within_days": 8,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Business and management",
+      "url": "https://aitraining.jobs/outcomes/business-and-management",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Innodata",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": {
+        "members": "50+",
+        "taken_on_pct": 30,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 20,
+        "half_told_us_of_a_yes_within_days": 8,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Writing and media",
+      "url": "https://aitraining.jobs/outcomes/writing-and-media",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Innodata",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 10
+        },
+        {
+          "name": "Remotasks",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Innodata",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 35,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": 14,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Design, arts and audio",
+      "url": "https://aitraining.jobs/outcomes/design-arts-and-audio",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "micro1",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Babel Audio",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mindrift",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Remotasks",
+          "pct": 5
+        },
+        {
+          "name": "xAI (SpaceXAI)",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "micro1",
+          "pct": 30
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Babel Audio",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 25,
+        "past_first_screening_pct": 30,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 35,
+        "half_told_us_of_a_yes_within_days": 6,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Health and medicine",
+      "url": "https://aitraining.jobs/outcomes/health-and-medicine",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Innodata",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "SuperAnnotate (SME)",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 40,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 20,
+        "half_told_us_of_a_yes_within_days": 16,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": 10
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Admin, support and service",
+      "url": "https://aitraining.jobs/outcomes/admin-support-and-service",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 30
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 15,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Data and AI work",
+      "url": "https://aitraining.jobs/outcomes?work=data-ai",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 35
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Remotasks",
+          "pct": 15
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 45
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Finance and accounting",
+      "url": "https://aitraining.jobs/outcomes/finance-and-accounting",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "Mercor",
+          "pct": 20
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Innodata",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Trades and operations",
+      "url": "https://aitraining.jobs/outcomes?work=trades",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Law",
+      "url": "https://aitraining.jobs/outcomes/law",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 40
+        },
+        {
+          "name": "micro1",
+          "pct": 25
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": null,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    }
+  ],
+  "by_country": [
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://aitraining.jobs/outcomes/united-kingdom",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "Mercor",
+          "pct": 30
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 40
+        },
+        {
+          "name": "micro1",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Brazil",
+      "country_code": "BR",
+      "url": "https://aitraining.jobs/outcomes/brazil",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "micro1",
+          "pct": 20
+        },
+        {
+          "name": "Alignerr",
+          "pct": 10
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "micro1",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "50+",
+        "taken_on_pct": 20,
+        "past_first_screening_pct": 60,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 20,
+        "half_told_us_of_a_yes_within_days": 12,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes/india",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 35
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Deccan AI (Soul AI)",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Uber AI Solutions",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 40
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 30,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": 10,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": 17
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "url": "https://aitraining.jobs/outcomes?country=FR",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "url": "https://aitraining.jobs/outcomes?country=JP",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "url": "https://aitraining.jobs/outcomes/philippines",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 30
+        },
+        {
+          "name": "Appen",
+          "pct": 20
+        },
+        {
+          "name": "Remotasks",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 40
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://aitraining.jobs/outcomes/canada",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 40
+        },
+        {
+          "name": "Mercor",
+          "pct": 30
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 35
+        },
+        {
+          "name": "micro1",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Nigeria",
+      "country_code": "NG",
+      "url": "https://aitraining.jobs/outcomes/nigeria",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Mindrift",
+          "pct": 15
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "micro1",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "Turing",
+          "pct": 15
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 40,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes/united-states",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 20
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "Babel Audio",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "Remotasks",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Snorkel AI Expert Community",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Welo Data",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Handshake AI",
+          "pct": 30
+        },
+        {
+          "name": "Mercor",
+          "pct": 25
+        },
+        {
+          "name": "micro1",
+          "pct": 20
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 10
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "100+",
+        "taken_on_pct": 35,
+        "past_first_screening_pct": 35,
+        "turned_down_pct": 10,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": 11,
+        "half_told_us_of_a_no_within_days": 4,
+        "half_told_us_of_paid_work_within_days": 12
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Türkiye",
+      "country_code": "TR",
+      "url": "https://aitraining.jobs/outcomes?country=TR",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "OneForma",
+          "pct": 15
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "iMerit",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "South Africa",
+      "country_code": "ZA",
+      "url": "https://aitraining.jobs/outcomes?country=ZA",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 20
+        },
+        {
+          "name": "Invisible",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Bangladesh",
+      "country_code": "BD",
+      "url": "https://aitraining.jobs/outcomes?country=BD",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 40
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 20
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "SuperAnnotate (SME)",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Vietnam",
+      "country_code": "VN",
+      "url": "https://aitraining.jobs/outcomes?country=VN",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 50
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Poland",
+      "country_code": "PL",
+      "url": "https://aitraining.jobs/outcomes?country=PL",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "TELUS Digital AI",
+          "pct": 20
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 20,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Egypt",
+      "country_code": "EG",
+      "url": "https://aitraining.jobs/outcomes?country=EG",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 55
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": null,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 40,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "url": "https://aitraining.jobs/outcomes?country=IT",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 50
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Colombia",
+      "country_code": "CO",
+      "url": "https://aitraining.jobs/outcomes?country=CO",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 45
+        },
+        {
+          "name": "micro1",
+          "pct": 25
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Kenya",
+      "country_code": "KE",
+      "url": "https://aitraining.jobs/outcomes/kenya",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Remotasks",
+          "pct": 20
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        },
+        {
+          "name": "Mindrift",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Sama",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "iMerit",
+          "pct": 20
+        },
+        {
+          "name": "Turing",
+          "pct": 20
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "url": "https://aitraining.jobs/outcomes?country=GR",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Appen",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Pakistan",
+      "country_code": "PK",
+      "url": "https://aitraining.jobs/outcomes?country=PK",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Turing",
+          "pct": 35
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 40,
+        "past_first_screening_pct": 35,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "South Korea",
+      "country_code": "KR",
+      "url": "https://aitraining.jobs/outcomes?country=KR",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "url": "https://aitraining.jobs/outcomes/spain",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 15
+        },
+        {
+          "name": "TransPerfect DataForce",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Welo Data",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Mercor",
+          "pct": 25
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Argentina",
+      "country_code": "AR",
+      "url": "https://aitraining.jobs/outcomes?country=AR",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Malaysia",
+      "country_code": "MY",
+      "url": "https://aitraining.jobs/outcomes?country=MY",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "TELUS Digital AI",
+          "pct": 25
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Australia",
+      "country_code": "AU",
+      "url": "https://aitraining.jobs/outcomes?country=AU",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 30
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "url": "https://aitraining.jobs/outcomes?country=DE",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Mexico",
+      "country_code": "MX",
+      "url": "https://aitraining.jobs/outcomes?country=MX",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "url": "https://aitraining.jobs/outcomes?country=PT",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 20,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "url": "https://aitraining.jobs/outcomes/indonesia",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 20
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 15
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Welo Data",
+          "pct": 10
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 30,
+        "past_first_screening_pct": 45,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Ireland",
+      "country_code": "IE",
+      "url": "https://aitraining.jobs/outcomes?country=IE",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "url": "https://aitraining.jobs/outcomes?country=FI",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Thailand",
+      "country_code": "TH",
+      "url": "https://aitraining.jobs/outcomes?country=TH",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 40
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Romania",
+      "country_code": "RO",
+      "url": "https://aitraining.jobs/outcomes?country=RO",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "TELUS Digital AI",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "country": "Ethiopia",
+      "country_code": "ET",
+      "url": "https://aitraining.jobs/outcomes?country=ET",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "AfterQuery",
+          "pct": 35
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    }
+  ],
+  "by_kind_of_work_and_country": [
+    {
+      "kind_of_work": "Science, math and engineering",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=stem&country=IN",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 40
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Turing",
+          "pct": 15
+        },
+        {
+          "name": "Deccan AI (Soul AI)",
+          "pct": 10
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 55
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": null,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=IN",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "Innodata",
+          "pct": 25
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        },
+        {
+          "name": "iMerit",
+          "pct": 10
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        },
+        {
+          "name": "Welo Data",
+          "pct": 10
+        },
+        {
+          "name": "Alignerr",
+          "pct": 5
+        },
+        {
+          "name": "Babel Audio",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 5
+        },
+        {
+          "name": "Invisible",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        },
+        {
+          "name": "Uber AI Solutions",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Welo Data",
+          "pct": 10
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "OneForma",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        },
+        {
+          "name": "Turing",
+          "pct": 5
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 45,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 55,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 25,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Japan",
+      "country_code": "JP",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=JP",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Science, math and engineering",
+      "country": "Philippines",
+      "country_code": "PH",
+      "url": "https://aitraining.jobs/outcomes?work=stem&country=PH",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 60
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=software&country=IN",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 35
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 15
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        },
+        {
+          "name": "Appen",
+          "pct": 5
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 5
+        },
+        {
+          "name": "Deccan AI (Soul AI)",
+          "pct": 5
+        },
+        {
+          "name": "iMerit",
+          "pct": 5
+        },
+        {
+          "name": "Mercor",
+          "pct": 5
+        },
+        {
+          "name": "micro1",
+          "pct": 5
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 5
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 40
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 10
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 10
+        },
+        {
+          "name": "Turing",
+          "pct": 10
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 25,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 35,
+        "past_first_screening_pct": null,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Nigeria",
+      "country_code": "NG",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=NG",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 55,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Design, arts and audio",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=creative&country=US",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Handshake AI",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Türkiye",
+      "country_code": "TR",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=TR",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 45
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Vietnam",
+      "country_code": "VN",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=VN",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 55
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 45,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Business and management",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=business&country=IN",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 45
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 55
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 20,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Poland",
+      "country_code": "PL",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=PL",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Science, math and engineering",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=stem&country=US",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 35
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Handshake AI",
+          "pct": 50
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 50,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Data and AI work",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=data-ai&country=IN",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 60
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 60
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 20,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Italy",
+      "country_code": "IT",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=IT",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 50
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=CA",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Bangladesh",
+      "country_code": "BD",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=BD",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 40
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 25
+        },
+        {
+          "name": "Appen",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Egypt",
+      "country_code": "EG",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=EG",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 50
+        },
+        {
+          "name": "Appen",
+          "pct": 20
+        },
+        {
+          "name": "OneForma",
+          "pct": 15
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Brazil",
+      "country_code": "BR",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=BR",
+      "members_with_paid_work_on_their_cv": "100+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 20
+        },
+        {
+          "name": "Alignerr",
+          "pct": 15
+        },
+        {
+          "name": "micro1",
+          "pct": 15
+        },
+        {
+          "name": "Appen",
+          "pct": 10
+        },
+        {
+          "name": "OneForma",
+          "pct": 10
+        },
+        {
+          "name": "TELUS Digital AI",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "micro1",
+          "pct": 25
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Business and management",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=business&country=US",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Kenya",
+      "country_code": "KE",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=KE",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Remotasks",
+          "pct": 20
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 45,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Teaching",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=education&country=IN",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Finance and accounting",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=finance&country=IN",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 35
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=software&country=US",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "Handshake AI",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        },
+        {
+          "name": "DataAnnotation",
+          "pct": 10
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Handshake AI",
+          "pct": 35
+        },
+        {
+          "name": "Mercor",
+          "pct": 25
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": null,
+        "past_first_screening_pct": 50,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": 35,
+        "half_told_us_of_a_yes_within_days": null,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Science, math and engineering",
+      "country": "Kenya",
+      "country_code": "KE",
+      "url": "https://aitraining.jobs/outcomes?work=stem&country=KE",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=US",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        },
+        {
+          "name": "Mercor",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Finance and accounting",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=finance&country=US",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 35
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Design, arts and audio",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=creative&country=IN",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Mercor",
+          "pct": 25
+        },
+        {
+          "name": "micro1",
+          "pct": 25
+        },
+        {
+          "name": "Innodata",
+          "pct": 20
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 20
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Spain",
+      "country_code": "ES",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=ES",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "TransPerfect DataForce",
+          "pct": 25
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 35,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Admin, support and service",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=service&country=IN",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 60
+        }
+      ],
+      "began_in_the_last_12_months_at": [
+        {
+          "name": "Innodata",
+          "pct": 75
+        }
+      ],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Health and medicine",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=health&country=US",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": {
+        "members": "25+",
+        "taken_on_pct": 65,
+        "past_first_screening_pct": null,
+        "turned_down_pct": null,
+        "no_answer_yet_pct": null,
+        "half_told_us_of_a_yes_within_days": 10,
+        "half_told_us_of_a_no_within_days": null,
+        "half_told_us_of_paid_work_within_days": null
+      },
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Mexico",
+      "country_code": "MX",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=MX",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "country": "Kenya",
+      "country_code": "KE",
+      "url": "https://aitraining.jobs/outcomes?work=software&country=KE",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Health and medicine",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=health&country=IN",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 30,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Philippines",
+      "country_code": "PH",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=PH",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Appen",
+          "pct": 35
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 30
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 50,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Science, math and engineering",
+      "country": "Nigeria",
+      "country_code": "NG",
+      "url": "https://aitraining.jobs/outcomes?work=stem&country=NG",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Writing and media",
+      "country": "India",
+      "country_code": "IN",
+      "url": "https://aitraining.jobs/outcomes?work=writing&country=IN",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 65
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 20,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "country": "Nigeria",
+      "country_code": "NG",
+      "url": "https://aitraining.jobs/outcomes?work=software&country=NG",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 50,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "country": "Philippines",
+      "country_code": "PH",
+      "url": "https://aitraining.jobs/outcomes?work=software&country=PH",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Innodata",
+          "pct": 35
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Writing and media",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://aitraining.jobs/outcomes?work=writing&country=US",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 30
+        },
+        {
+          "name": "Mercor",
+          "pct": 25
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 40,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Languages and translation",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "url": "https://aitraining.jobs/outcomes?work=language&country=ID",
+      "members_with_paid_work_on_their_cv": "50+",
+      "worked_at": [
+        {
+          "name": "Appen",
+          "pct": 25
+        },
+        {
+          "name": "Outlier (Scale AI)",
+          "pct": 25
+        },
+        {
+          "name": "RWS TrainAI Community",
+          "pct": 15
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 50,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Software and IT",
+      "country": "Pakistan",
+      "country_code": "PK",
+      "url": "https://aitraining.jobs/outcomes?work=software&country=PK",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [
+        {
+          "name": "Turing",
+          "pct": 60
+        }
+      ],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Design, arts and audio",
+      "country": "Philippines",
+      "country_code": "PH",
+      "url": "https://aitraining.jobs/outcomes?work=creative&country=PH",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": 50,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    },
+    {
+      "kind_of_work": "Admin, support and service",
+      "country": "Philippines",
+      "country_code": "PH",
+      "url": "https://aitraining.jobs/outcomes?work=service&country=PH",
+      "members_with_paid_work_on_their_cv": "25+",
+      "worked_at": [],
+      "began_in_the_last_12_months_at": [],
+      "worked_at_more_than_one_platform_pct": null,
+      "applications": null,
+      "wait_for_an_answer": null,
+      "wait_for_the_first_payment": null
+    }
+  ]
+}
